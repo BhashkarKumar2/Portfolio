@@ -2,9 +2,10 @@ import Reveal from './Reveal';
 import { profile } from '../data/portfolio';
 
 const highlights = [
-  { k: 'Focus', v: 'Full-stack & agentic AI systems' },
-  { k: 'Currently', v: 'Final-year B.Tech, DTU' },
-  { k: 'Toolkit', v: 'React · Node · Spring Boot · LangGraph' },
+  { k: 'Currently', v: 'Associate Engineer, IndiaMART' },
+  { k: 'Focus', v: 'Production AI agents & full-stack' },
+  { k: 'Toolkit', v: 'Python · LangGraph · React · Node · Java' },
+  { k: 'Education', v: 'B.Tech CE, DTU · 2026 · 8.02' },
 ];
 
 const About = () => {

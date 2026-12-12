@@ -18,7 +18,7 @@ const ProjectCard = ({ p, index }) => {
               src={p.image}
               alt={p.title}
               loading="lazy"
-              className="h-full w-full object-cover transition-transform duration-500 hover:scale-[1.03]"
+              className={`h-full w-full object-cover ${p.imageTopLeft ? 'object-left-top' : ''} transition-transform duration-500 hover:scale-[1.03]`}
             />
           ) : (
             <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-indigo-500/25 via-fuchsia-400/20 to-sky-400/25">

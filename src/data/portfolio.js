@@ -2,15 +2,15 @@
 
 export const profile = {
   name: "Bhashkar Kumar",
-  role: "Software Engineer",
-  tagline: "Full-Stack Developer & Agentic AI Builder",
+  role: "AI Engineer",
+  tagline: "I build AI agents that ship to production",
   location: "New Delhi, India",
   status: "Open to opportunities",
   email: "bhashkarkumar2063@gmail.com",
   phone: "+91 8188946300",
   resume: "/resume.pdf",
   intro:
-    "I build scalable web applications and agentic AI systems. Associate Engineer at IndiaMART building production AI agents, Computer Engineering graduate from DTU (2026), former SDE Intern at Expedia Group, and a competitive programmer (LeetCode Knight, peak 1892, 1,400+ problems solved).",
+    "Associate Engineer at IndiaMART, where my conversational agent lifted BuyLead relevancy by 75% for 1,000 sellers. Previously SDE Intern at Expedia Group. DTU Computer Engineering '26 · LeetCode Knight.",
   about:
     "I'm a 2026 B.Tech Computer Engineering graduate from Delhi Technological University who enjoys turning hard problems into clean, reliable software. Today I build conversational AI agents at IndiaMART. My work spans production backends in Java/Spring Boot, full-stack products with React and Node.js, modular agent runtimes built on LangGraph and LangChain, and small AI tools that run themselves — from LLM-powered lead triage to a daily job-matching agent. I care about correctness, thoughtful architecture, and shipping things that hold up under real load.",
   socials: {
@@ -22,10 +22,10 @@ export const profile = {
 };
 
 export const stats = [
-  { value: 8.02, decimals: 2, label: "CGPA · DTU" },
+  { value: 75, suffix: "%", label: "BuyLead relevancy lift @ IndiaMART" },
+  { value: 23, label: "Enterprise tools in my agent runtime" },
   { value: 1892, label: "LeetCode peak (Knight)" },
   { value: 1400, suffix: "+", label: "LeetCode problems solved" },
-  { value: 40, suffix: "%", label: "Faster data retrieval @ Expedia" },
 ];
 
 export const experience = [
@@ -41,6 +41,18 @@ export const experience = [
     ],
   },
   {
+    company: "IndiaMART",
+    role: "Software Development Engineering Intern · Agentic Ticket Resolution",
+    period: "Jan 2026 – Jun 2026",
+    location: "Noida, India",
+    tech: ["Python", "FastAPI", "LangGraph", "LangChain", "DeepSeek"],
+    points: [
+      "Architected a modular agent runtime separating orchestration, domain skills, tool semantics, and safety policies, with progressive context loading across 23 enterprise tools.",
+      "Built request-isolated execution using LangGraph memory, virtual filesystems, middleware-managed scratchpads, scoped caches, failure logs, and lifecycle cleanup.",
+      "Designed a two-stage inference pipeline: unconstrained tool-driven reasoning followed by function-calling schema repair, deterministic validation, and failure recovery.",
+    ],
+  },
+  {
     company: "Expedia Group",
     role: "Software Development Engineering Intern",
     period: "Jun 2025 – Jul 2025",
@@ -51,18 +63,6 @@ export const experience = [
       "Developed and deployed robust RESTful APIs using Java and Spring Boot to query large datasets directly from AWS S3, projected to improve data retrieval efficiency by 40%.",
       "Collaborated with Data Engineering teams to design optimized S3 data schemas ensuring scalability for 10M+ records, and partnered with frontend engineers for seamless UI integration.",
       "Followed agile practices and contributed to code reviews that reduced post-deployment bugs by 30%, ensuring consistent software quality.",
-    ],
-  },
-  {
-    company: "IndiaMART",
-    role: "Software Development Engineering Intern · Agentic Ticket Resolution",
-    period: "Jan 2026 – Jun 2026",
-    location: "Noida, India",
-    tech: ["Python", "FastAPI", "LangGraph", "LangChain", "DeepSeek"],
-    points: [
-      "Architected a modular agent runtime separating orchestration, domain skills, tool semantics, and safety policies, with progressive context loading across 23 enterprise tools.",
-      "Built request-isolated execution using LangGraph memory, virtual filesystems, middleware-managed scratchpads, scoped caches, failure logs, and lifecycle cleanup.",
-      "Designed a two-stage inference pipeline: unconstrained tool-driven reasoning followed by function-calling schema repair, deterministic validation, and failure recovery.",
     ],
   },
 ];
@@ -106,6 +106,8 @@ export const projects = [
     title: "IndiaMART Enquiry Triage",
     blurb:
       "An AI router that sorts incoming IndiaMART buyer enquiries into junk, routine, and hot leads, and drafts the right reply for each.",
+    image: "/projects/indiamart-triage.png",
+    imageTopLeft: true,
     tech: ["Node.js", "Jev (TypeSafe AI)", "Groq", "LLM"],
     points: [
       "Uses a typed decision model to score every lead in one call (intent, genuineness, deal size, urgency) in ~300 ms, routing it to discard, a template reply, or an AI-drafted reply.",
@@ -119,6 +121,8 @@ export const projects = [
     title: "Job Radar",
     blurb:
       "A zero-cost agent that hunts for matching jobs every morning and sends the best ones to Telegram.",
+    image: "/projects/job-radar.png",
+    imageTopLeft: true,
     tech: ["Python", "Claude", "GitHub Actions", "Telegram Bot API"],
     points: [
       "Runs daily on GitHub Actions: pulls fresh listings from the JSearch API, has Claude score each one against my profile, and filters by salary and seniority.",
@@ -130,6 +134,8 @@ export const projects = [
     title: "DSA Practice Lab",
     blurb:
       "An interview-practice tool: paste a problem and one sample test, and it builds a full test suite for you.",
+    image: "/projects/dsa-practice.png",
+    imageTopLeft: true,
     tech: ["Node.js", "Python", "Claude", "Monaco Editor"],
     points: [
       "Has an LLM write a brute-force reference and a random-input generator, checks the reference against the official sample, and labels new test cases with it.",
@@ -141,6 +147,8 @@ export const projects = [
     title: "Reel Stickers",
     blurb:
       "Turns an Instagram reel or video into ready-to-import WhatsApp and Telegram sticker packs.",
+    image: "/projects/reel-stickers.png",
+    imageTopLeft: true,
     tech: ["React", "Python", "Computer Vision", "Vercel", "Render"],
     points: [
       "Samples frames, detects people and pets, and shortlists the sharpest non-duplicate shots for you to pick from.",

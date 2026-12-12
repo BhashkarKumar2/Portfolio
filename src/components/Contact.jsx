@@ -21,8 +21,8 @@ const Contact = () => {
             Let's build something together.
           </h2>
           <p className="mx-auto mt-4 max-w-md text-base text-ink-soft">
-            I'm open to internships, full-time roles, and interesting collaborations. The fastest
-            way to reach me is email.
+            I'm open to full-time Software Engineer and AI Engineer roles. The fastest way to reach me
+            is email — I usually reply within a day.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
