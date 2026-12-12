@@ -10,9 +10,9 @@ export const profile = {
   phone: "+91 8188946300",
   resume: "/resume.pdf",
   intro:
-    "I build scalable web applications and agentic AI systems. Former SDE Intern at Expedia Group, final-year Computer Engineering student at DTU, and a competitive programmer (LeetCode Knight, 1892).",
+    "I build scalable web applications and agentic AI systems. Computer Engineering graduate from DTU (2026), former SDE Intern at Expedia Group, and a competitive programmer (LeetCode Knight, peak 1892, 1,400+ problems solved).",
   about:
-    "I'm a final-year B.Tech Computer Engineering student at Delhi Technological University who enjoys turning hard problems into clean, reliable software. My work spans production backends in Java/Spring Boot, full-stack products with React and Node.js, and modular agent runtimes built on LangGraph and LangChain. I care about correctness, thoughtful architecture, and shipping things that hold up under real load.",
+    "I'm a 2026 B.Tech Computer Engineering graduate from Delhi Technological University who enjoys turning hard problems into clean, reliable software. My work spans production backends in Java/Spring Boot, full-stack products with React and Node.js, modular agent runtimes built on LangGraph and LangChain, and small AI tools that run themselves — from LLM-powered lead triage to a daily job-matching agent. I care about correctness, thoughtful architecture, and shipping things that hold up under real load.",
   socials: {
     github: "https://github.com/BhashkarKumar2",
     linkedin: "https://www.linkedin.com/in/bhashkar-kumar-351a77257/",
@@ -23,8 +23,8 @@ export const profile = {
 
 export const stats = [
   { value: 8.02, decimals: 2, label: "CGPA · DTU" },
-  { value: 1892, label: "LeetCode (Knight)" },
-  { value: 1200, suffix: "+", label: "Codeforces rating" },
+  { value: 1892, label: "LeetCode peak (Knight)" },
+  { value: 1400, suffix: "+", label: "LeetCode problems solved" },
   { value: 40, suffix: "%", label: "Faster data retrieval @ Expedia" },
 ];
 
@@ -78,11 +78,12 @@ export const projects = [
     title: "JustUs",
     blurb:
       "A real-time, end-to-end-encrypted chat app with WebRTC calling and built-in Gemini group intelligence.",
-    tech: ["React", "Node.js", "Socket.io", "Gemini"],
+    tech: ["React", "Node.js", "Socket.io", "WebRTC", "Electron", "Gemini"],
     image: "/projects/justus.png",
     points: [
       "Built 25 Socket.io handlers for one-to-one and group chat across 7 message types, with sync, reactions, and WebRTC; added Curve25519 / XSalsa20-Poly1305 E2EE and 30-msg/min limits.",
       "Added Gemini group AI for summaries (200 messages) and Q&A/actions (100-message context), plus 4-tier translation backed by a 1,000-entry cache.",
+      "Shipped a Windows desktop app (Electron) and live location sharing — one-off pins or live tracking for 15 min / 1 h / 8 h in DMs and groups.",
     ],
     links: {
       demo: "https://just-us-liard.vercel.app/",
@@ -90,23 +91,77 @@ export const projects = [
     },
     featured: true,
   },
+  {
+    title: "IndiaMART Enquiry Triage",
+    blurb:
+      "An AI router that sorts incoming IndiaMART buyer enquiries into junk, routine, and hot leads, and drafts the right reply for each.",
+    tech: ["Node.js", "Jev (TypeSafe AI)", "Groq", "LLM"],
+    points: [
+      "Uses a typed decision model to score every lead in one call (intent, genuineness, deal size, urgency) in ~300 ms, routing it to discard, a template reply, or an AI-drafted reply.",
+      "Reads leads in IndiaMART's Pull API format, with a keyword fallback when no model key is set and a dashboard for reviewing the routed queue.",
+    ],
+    links: {
+      github: "https://github.com/BhashkarKumar2/indiamart-enquiry-triage",
+    },
+  },
+  {
+    title: "Job Radar",
+    blurb:
+      "A zero-cost agent that hunts for matching jobs every morning and sends the best ones to Telegram.",
+    tech: ["Python", "Claude", "GitHub Actions", "Telegram Bot API"],
+    points: [
+      "Runs daily on GitHub Actions: pulls fresh listings from the JSearch API, has Claude score each one against my profile, and filters by salary and seniority.",
+      "De-duplicates across runs with committed state, writes a daily report, and pushes the top matches to a Telegram bot — all inside free-tier limits.",
+    ],
+    links: {},
+  },
+  {
+    title: "DSA Practice Lab",
+    blurb:
+      "An interview-practice tool: paste a problem and one sample test, and it builds a full test suite for you.",
+    tech: ["Node.js", "Python", "Claude", "Monaco Editor"],
+    points: [
+      "Has an LLM write a brute-force reference and a random-input generator, checks the reference against the official sample, and labels new test cases with it.",
+      "Browser editor with run and stress-test modes; every mismatch found in stress testing is saved as a new test case. Solutions run in sandboxed, time-limited child processes.",
+    ],
+    links: {},
+  },
+  {
+    title: "Reel Stickers",
+    blurb:
+      "Turns an Instagram reel or video into ready-to-import WhatsApp and Telegram sticker packs.",
+    tech: ["React", "Python", "Computer Vision", "Vercel", "Render"],
+    points: [
+      "Samples frames, detects people and pets, and shortlists the sharpest non-duplicate shots for you to pick from.",
+      "Cuts out the picks and renders 512 px stickers in each platform's format (.webp for WhatsApp, .png for Telegram).",
+    ],
+    links: {
+      demo: "https://reel-stickers.vercel.app",
+    },
+  },
 ];
 
 export const skills = [
-  { group: "Languages", items: ["C++", "Python", "Java", "JavaScript"] },
+  { group: "Languages", items: ["C++", "Python", "Java", "JavaScript", "TypeScript", "Go"] },
   {
     group: "Frameworks & Libraries",
-    items: ["React.js", "Node.js", "Express.js", "Spring Boot", "NumPy"],
+    items: ["React.js", "Node.js", "Express.js", "Spring Boot", "FastAPI", "Socket.io", "Electron", "NumPy"],
+  },
+  {
+    group: "Agentic AI",
+    items: ["LangGraph", "LangChain", "MCP", "Function calling", "Prompt Engineering", "Gemini", "Claude"],
+  },
+  {
+    group: "Data & Cloud",
+    items: ["MongoDB", "AWS S3", "Docker", "GitHub Actions", "Vercel", "Render"],
   },
   {
     group: "Developer & AI Tools",
     items: [
       "Git",
-      "LangChain",
-      "Prompt Engineering",
       "VS Code",
       "IntelliJ",
-      "Claude",
+      "Claude Code",
       "Codex",
       "GitHub Copilot",
     ],
@@ -128,12 +183,12 @@ export const skills = [
 export const achievements = [
   {
     title: "LeetCode Knight",
-    detail: "Rating of 1892 — top competitive tier.",
+    detail: "Peak rating 1892 across 46 contests · 1,400+ problems solved.",
     href: "https://leetcode.com/u/Bhashkar_Kumar/",
   },
   {
     title: "Codeforces",
-    detail: "1200+ rating across rated contests.",
+    detail: "Max rating 1253 (Pupil).",
     href: "https://codeforces.com/profile/bhashkarkumar2063/",
   },
 ];
