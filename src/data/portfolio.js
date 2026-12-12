@@ -10,9 +10,9 @@ export const profile = {
   phone: "+91 8188946300",
   resume: "/resume.pdf",
   intro:
-    "I build scalable web applications and agentic AI systems. Computer Engineering graduate from DTU (2026), former SDE Intern at Expedia Group, and a competitive programmer (LeetCode Knight, peak 1892, 1,400+ problems solved).",
+    "I build scalable web applications and agentic AI systems. Associate Engineer at IndiaMART building production AI agents, Computer Engineering graduate from DTU (2026), former SDE Intern at Expedia Group, and a competitive programmer (LeetCode Knight, peak 1892, 1,400+ problems solved).",
   about:
-    "I'm a 2026 B.Tech Computer Engineering graduate from Delhi Technological University who enjoys turning hard problems into clean, reliable software. My work spans production backends in Java/Spring Boot, full-stack products with React and Node.js, modular agent runtimes built on LangGraph and LangChain, and small AI tools that run themselves — from LLM-powered lead triage to a daily job-matching agent. I care about correctness, thoughtful architecture, and shipping things that hold up under real load.",
+    "I'm a 2026 B.Tech Computer Engineering graduate from Delhi Technological University who enjoys turning hard problems into clean, reliable software. Today I build conversational AI agents at IndiaMART. My work spans production backends in Java/Spring Boot, full-stack products with React and Node.js, modular agent runtimes built on LangGraph and LangChain, and small AI tools that run themselves — from LLM-powered lead triage to a daily job-matching agent. I care about correctness, thoughtful architecture, and shipping things that hold up under real load.",
   socials: {
     github: "https://github.com/BhashkarKumar2",
     linkedin: "https://www.linkedin.com/in/bhashkar-kumar-351a77257/",
@@ -30,6 +30,17 @@ export const stats = [
 
 export const experience = [
   {
+    company: "IndiaMART",
+    role: "Associate Engineer",
+    period: "Jul 2026 – Present",
+    location: "Noida, India",
+    tech: ["Python", "LangGraph", "LLM Agents"],
+    points: [
+      "Engineered a verification pipeline that measures BuyLead irrelevancy before and after agent execution, enabling continuous relevancy tracking for 1,000 sellers.",
+      "Built a real-time conversational agent that questions sellers, identifies root causes of BuyLead irrelevancy, and autonomously resolves issues, improving BuyLead relevancy by 75%.",
+    ],
+  },
+  {
     company: "Expedia Group",
     role: "Software Development Engineering Intern",
     period: "Jun 2025 – Jul 2025",
@@ -44,7 +55,7 @@ export const experience = [
   },
   {
     company: "IndiaMART",
-    role: "Agentic Ticket Resolution System",
+    role: "Software Development Engineering Intern · Agentic Ticket Resolution",
     period: "Jan 2026 – Jun 2026",
     location: "Noida, India",
     tech: ["Python", "FastAPI", "LangGraph", "LangChain", "DeepSeek"],

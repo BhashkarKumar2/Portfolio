@@ -12,7 +12,7 @@ const Experience = () => {
 
       <div className="mt-10 space-y-6">
         {experience.map((job, i) => (
-          <Reveal key={job.company} delay={i * 0.06}>
+          <Reveal key={`${job.company}-${job.role}`} delay={i * 0.06}>
             <article className="glass glass-hover rounded-2xl p-6 sm:p-8">
               <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
